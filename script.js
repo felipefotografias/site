@@ -16,8 +16,9 @@ const photos = [
   { s: "img/evento-04.jpg",  t: "Festa fumaça",     c: "evento",  r: "tall"   },
   { s: "img/esporte-05.jpg", t: "Tiro de escanteio",    c: "esporte", r: "tall"   },
   { s: "img/esporte-06.jpg", t: "Fitdance",        c: "esporte", r: "wide"   },
-  {s: "img/evento-05.jpg, t: "Nova vida, momentos a dois",        c: "evento", r: "tall"   },
-  {s: "img/evento-06.jpg, t: "Beijo da mão",        c: "evento", r: "wide"   },
+{ s: "img/evento-05.jpg", t: "Nova vida, momentos a dois", c: "evento", r: "tall" },
+{ s: "img/evento-06.jpg", t: "Beijo da mão", c: "evento", r: "wide" }
+
 ];
 
 const gallery = document.getElementById("gallery");
