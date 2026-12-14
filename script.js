@@ -20,7 +20,6 @@ const photos = [
 { s: "img/evento-06.JPG", t: "Beijo da mão", c: "evento", r: "wide" },
 { s: "img/esporte-07.JPG", t: "Corredo de rua", c: "esporte", r: "tall" },
 { s: "img/esporte-08.JPG", t: "Corrida na orla da praia", c: "esporte", r: "wide" }
-
 ];
 
 const gallery = document.getElementById("gallery");
