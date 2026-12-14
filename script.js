@@ -17,6 +17,8 @@ const photos = [
   { s: "img/esporte-05.jpg", t: "Tiro de escanteio",    c: "esporte", r: "tall"   },
   { s: "img/esporte-06.jpg", t: "Fitdance",        c: "esporte", r: "wide"   },
 { s: "img/evento-05.JPG", t: "Nova vida, momentos a dois", c: "evento", r: "tall" },
+{ s: "img/evento-06.JPG", t: "Beijo da mão", c: "evento", r: "wide" },
+{ s: "img/evento-05.JPG", t: "Nova vida, momentos a dois", c: "evento", r: "tall" },
 { s: "img/evento-06.JPG", t: "Beijo da mão", c: "evento", r: "wide" }
 
 ];
